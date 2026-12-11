@@ -6,10 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="website1.css">
     <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="lastdiv.css">
     <title>Website1</title>
 </head>
 
 <body>
+
     <div id="navbar"></div>
 
     <script>
@@ -19,6 +21,7 @@
                 document.getElementById("navbar").innerHTML = data;
             });
     </script>
+    
     <section class="web">
         <div class="parent">
             <div class="cart1">
@@ -38,6 +41,17 @@
             </div>
         </div>
     </section>
+
+    <div id="lastdiv"></div>
+    
+    <script>
+        fetch("lastdiv.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("lastdiv").innerHTML = data;
+            });
+    </script>
+
 </body>
 
 </html>
